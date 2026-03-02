@@ -128,6 +128,8 @@
                                         nil];
     } else {
         // iOS6- methods
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Wdeprecated-declarations"
         selectedAttributesDictionary = [NSDictionary dictionaryWithObjectsAndKeys:
                                         self.selectedFontColor,
                                         UITextAttributeTextColor,
@@ -138,6 +140,7 @@
                                         self.selectedFont,
                                         UITextAttributeFont,
                                         nil];
+#pragma clang diagnostic pop
     }
     
     [self setTitleTextAttributes:selectedAttributesDictionary forState:UIControlStateSelected];
@@ -158,6 +161,8 @@
                                           nil];
 	} else {
         // iOS6- methods.
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Wdeprecated-declarations"
         deselectedAttributesDictionary = [NSDictionary dictionaryWithObjectsAndKeys:
                                           self.deselectedFontColor,
                                           UITextAttributeTextColor,
@@ -168,6 +173,7 @@
                                           self.deselectedFont,
                                           UITextAttributeFont,
                                           nil];
+#pragma clang diagnostic pop
     }
     [self setTitleTextAttributes:deselectedAttributesDictionary forState:UIControlStateNormal];
 
@@ -187,6 +193,8 @@
                 nil];
     } else {
         // iOS6- methods
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Wdeprecated-declarations"
         disabledAttributesDictionary = [NSDictionary dictionaryWithObjectsAndKeys:
                 self.disabledFontColor,
                 UITextAttributeTextColor,
@@ -197,6 +205,7 @@
                 self.disabledFont,
                 UITextAttributeFont,
                 nil];
+#pragma clang diagnostic pop
     }
 
     [self setTitleTextAttributes:disabledAttributesDictionary forState:UIControlStateDisabled];
@@ -218,6 +227,8 @@
                                         nil];
     } else {
         // iOS6- methods
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Wdeprecated-declarations"
         highlightedAttributesDictionary = [NSDictionary dictionaryWithObjectsAndKeys:
                                         self.highlightedFontColor,
                                         UITextAttributeTextColor,
@@ -228,6 +239,7 @@
                                         self.highlightedFont,
                                         UITextAttributeFont,
                                         nil];
+#pragma clang diagnostic pop
     }
     
     [self setTitleTextAttributes:highlightedAttributesDictionary forState:UIControlStateHighlighted];

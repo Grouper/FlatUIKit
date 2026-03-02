@@ -27,9 +27,11 @@
         [titleTextAttributes setObject:shadow forKey:NSShadowAttributeName];
     } else {
         // Pre-iOS6 methods
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Wdeprecated-declarations"
         [titleTextAttributes setValue:[UIColor clearColor] forKey:UITextAttributeTextShadowColor];
         [titleTextAttributes setValue:[NSValue valueWithUIOffset:UIOffsetZero] forKey:UITextAttributeTextShadowOffset];
-
+#pragma clang diagnostic pop
     }
     
     [self setTitleTextAttributes:titleTextAttributes];
