@@ -13,7 +13,9 @@
 
 - (void) configureFlatNavigationBarWithColor:(UIColor *)color {
     [self setBackgroundImage:[UIImage imageWithColor:color cornerRadius:0]
-               forBarMetrics:UIBarMetricsDefault & UIBarMetricsLandscapePhone];
+               forBarMetrics:UIBarMetricsDefault];
+    [self setBackgroundImage:[UIImage imageWithColor:color cornerRadius:0]
+               forBarMetrics:UIBarMetricsCompact];
     NSMutableDictionary *titleTextAttributes = [[self titleTextAttributes] mutableCopy];
     if (!titleTextAttributes) {
         titleTextAttributes = [NSMutableDictionary dictionary];
